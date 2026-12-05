@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4daff5"><meta name="description" content="点击开始，3、2、1，在30秒内收好旅行物品。">
+<title>收纳大挑战 · 限时收纳</title><link rel="icon" href="assets/loading-case.png"><link rel="preload" href="assets/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="收纳大挑战"><div id="scene" data-phase="loading">
+<img id="game-base" class="full-image" src="assets/game-base.png" alt="海边野餐垫上的旅行收纳箱" draggable="false">
+<img id="clean-lower-case" src="assets/case-clean.png" alt="" draggable="false">
+<img id="storage-outlines" class="full-image" src="assets/storage-outlines.svg" alt="" draggable="false">
+<div class="hud" id="hud">
+<img class="time-base" src="assets/time-base.png" alt=""><img class="clock" src="assets/clock.png" alt="">
+<div class="time-value" id="time-value" aria-label="剩余30秒"><span id="seconds">30</span><small>s</small></div>
+<img class="score-base" src="assets/score-base.png" alt=""><img class="trophy" src="assets/trophy.png" alt="">
+<span class="score-value" id="score" aria-label="得分0">0</span>
+</div>
+<div id="targets" aria-label="收纳位置"></div><div id="placed-items"></div>
+<div id="items" aria-label="待收纳的旅行物品" hidden></div>
+<div id="drop-highlight" aria-hidden="true"></div><div id="particles" aria-hidden="true"></div>
+<img id="gesture" src="assets/gesture.png" alt="" draggable="false" hidden>
+<button id="start-button" class="art-button start-button" aria-label="开始" hidden><span class="sr-only">开始</span></button>
+<div id="countdown" class="countdown" hidden><span id="countdown-number">3</span></div>
+<div id="modal" class="result-overlay" hidden role="dialog" aria-modal="true" aria-label="挑战结果">
+<img id="modal-art" class="full-image" src="assets/result-success.png" alt="">
+<button id="result-button" class="popup-button" aria-label="立即领取"></button>
+<button id="result-close" class="popup-close-hotspot" aria-label="关闭结果弹窗"></button>
+</div>
+<div id="loading" class="loading"><img class="full-image" src="assets/loading-bg.png" alt=""><img class="loading-case" src="assets/loading-case.png" alt="准备旅行行李"><div class="loading-track"><span id="loading-bar"></span></div><span id="loading-text">正在整理旅行好物…</span></div>
+<p id="live-region" class="sr-only" aria-live="polite"></p>
+</div></main>
+<script type="module" src="app.js"></script>
+</body></html>
